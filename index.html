@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Профессиональный монтаж и обслуживание слаботочных систем. Видеонаблюдение, СКУД, СКС, Wi-Fi, ОПС, биометрия и IT-инфраструктура для бизнеса.">
+    <meta name="keywords" content="слаботочные системы, видеонаблюдение, СКУД, монтаж, обслуживание, Москва">
+    <meta name="author" content="SLABOTOCHKA.PRO">
+    <meta name="theme-color" content="#0d47a1">
+    <meta property="og:title" content="Слаботочные Системы | Профессиональный Монтаж и Обслуживание">
+    <meta property="og:description" content="Комплексные решения для бизнеса и госструктур. Проектирование, монтаж и обслуживание инфраструктуры.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://slabotochka.pro">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Russian">
+    <title>Слаботочные Системы | Профессиональный Монтаж и Обслуживание</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="canonical" href="https://slabotochka.pro">
+    
+    <!-- Структурированные данные для Яндекса и Google -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "SLABOTOCHKA.PRO",
+        "description": "Профессиональные слаботочные системы",
+        "telephone": "+7 (999) 000-00-00",
+        "email": "info@slabotochka.pro",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Примерная, д. 1",
+            "addressLocality": "Москва",
+            "postalCode": "100000",
+            "addressCountry": "RU"
+        },
+        "url": "https://slabotochka.pro",
+        "serviceArea": "RU",
+        "areaServed": "RU"
+    }
+    </script>
+    
+    <style>
+        /* --- Основные стили (CSS) --- */
+        :root {
+            --primary-color: #0d47a1; /* Темно-синий - доверие */
+            --accent-color: #ff6f00;  /* Оранжевый - энергия/действие */
+            --bg-light: #f4f6f8;
+            --text-dark: #333;
+            --text-light: #fff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Шапка */
+        header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .btn-cta {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-cta:hover {
+            background: #08306b;
+        }
+
+        /* Меню бургер */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 28px;
+            color: var(--primary-color);
+            cursor: pointer;
+        }
+
+        .nav-links.mobile-open {
+            display: flex !important;
+            flex-direction: column;
+            position: absolute;
+            top: 80px;
+            left: 0;
+            right: 0;
+            background: white;
+            padding: 20px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            gap: 15px;
+        }
+        .hero {
+            background: linear-gradient(rgba(13, 71, 161, 0.8), rgba(13, 71, 161, 0.8)), url('https://images.unsplash.com/photo-1558494949-ef526b0042a0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Секция услуг */
+        .services {
+            padding: 100px 0;
+            background: var(--bg-light);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card i {
+            font-size: 40px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Преимущества */
+        .features {
+            padding: 80px 0;
+            background: #fff;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+            gap: 40px;
+        }
+
+        .feature-item h3 {
+            margin-top: 15px;
+            color: var(--primary-color);
+        }
+
+        /* Футер */
+        footer {
+            background: #222;
+            color: #fff;
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .footer-col {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 20px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 20px;
+            color: var(--accent-color);
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* Адаптив для мобильных */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .nav-links { 
+                display: none;
+                flex-direction: column;
+                gap: 15px;
+            }
+            .navbar { 
+                justify-content: space-between;
+                flex-wrap: wrap;
+                height: auto;
+                padding: 15px 0;
+            }
+            .menu-toggle { display: block; }
+            .logo { font-size: 18px; gap: 5px; }
+            .btn-cta { padding: 8px 15px; font-size: 0.9rem; }
+            .hero { height: auto; padding: 150px 20px 100px; }
+            .services { padding: 60px 0; }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-title h2 { font-size: 1.8rem; }
+            .features-grid {
+                gap: 20px;
+                flex-direction: column;
+            }
+            .feature-item { width: 100%; }
+            .footer-content {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 { font-size: 1.8rem; }
+            .hero-content p { font-size: 0.9rem; }
+            .section-title h2 { font-size: 1.5rem; }
+            .service-card { padding: 20px; }
+            .service-card i { font-size: 30px; }
+            .navbar { height: auto; }
+            .logo { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <i class="fas fa-network-wired"></i> SLABOTOCHKA.PRO
+            </a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#services">Услуги</a>
+                <a href="#about">О нас</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <a href="#contact" class="btn-cta">Заказать расчет</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Профессиональные слаботочные системы</h1>
+            <p>Проектирование, монтаж и обслуживание инфраструктуры любой сложности. Комплексные решения для бизнеса и госструктур.</p>
+            <a href="#services" class="btn-cta" style="background: var(--accent-color);">Наши услуги</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши компетенции</h2>
+                <p>Полный спектр услуг от видеонаблюдения до серверных решений</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-video"></i>
+                    <h3>Видеонаблюдение (СВН)</h3>
+                    <p>Современные IP и аналоговые системы, удаленный доступ, облачное хранение архивов.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>Видеоаналитика</h3>
+                    <p>Распознавание лиц, номеров, детекторы движения и оставленных предметов. Интеллектуальный поиск.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-id-card"></i>
+                    <h3>СКУД и Биометрия</h3>
+                    <p>Турникеты, шлагбаумы, биометрическая идентификация и контроль температуры посетителей.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-sitemap"></i>
+                    <h3>СКС и Кабеленесущие системы</h3>
+                    <p>Структурированные кабельные системы любой категории. Профессиональная укладка лотков.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>ЛВС и Wi-Fi</h3>
+                    <p>Построение локальных сетей, сварка оптоволокна, бесшовный Wi-Fi для офисов и складов.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-fire-extinguisher"></i>
+                    <h3>ОПС (Сигнализация)</h3>
+                    <p>Охранная и пожарная сигнализация. Интеграция с системами оповещения и пожаротушения.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Оповещение и трансляция</h3>
+                    <p>Системы звукового оповещения (СОУЭ), фоновая музыка для торговых центров и офисов.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-server"></i>
+                    <h3>Сервера и СХД</h3>
+                    <p>Поставка и настройка серверов, рабочих станций и систем хранения данных.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-battery-full"></i>
+                    <h3>Бесперебойное питание</h3>
+                    <p>Системы гарантированного электропитания (ИБП) для защиты критически важного оборудования.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Почему выбирают профессионалов</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-user-tie fa-3x" style="color:var(--primary-color)"></i>
+                    <h3>Опыт</h3>
+                    <p>Сертифицированные инженеры</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-tools fa-3x" style="color:var(--primary-color)"></i>
+                    <h3>Качество</h3>
+                    <p>Профессиональный инструмент и монтаж</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-clock fa-3x" style="color:var(--primary-color)"></i>
+                    <h3>Сроки</h3>
+                    <p>Строгое соблюдение графиков</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>SLABOTOCHKA.PRO</h4>
+                    <p>Ваш надежный партнер в мире инженерных систем и IT-инфраструктуры.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +7 (999) 000-00-00</p>
+                        <p><i class="fas fa-envelope"></i> info@slabotochka.pro</p>
+                        <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</p>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Все права защищены. Компания "Слаботочные Системы".
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Меню бургер
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('mobile-open');
+        });
+
+        // Закрытие меню при клике на ссылку
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('mobile-open');
+            });
+        });
+
+        // Плавная прокрутка
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
